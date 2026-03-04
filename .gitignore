@@ -1,0 +1,45 @@
+# Personal CV data
+CV_Achievements_Master.md
+CV 25.docx
+CV 25.pdf
+CV_Session_Summary.md
+
+# Application-specific data (contains personal CVs, JDs, tailored bullets)
+Jobs/
+
+# Past applications (personal CVs, cover letters, tax docs)
+CE/
+
+# Old application folders
+Actuals/
+Aquablue/
+Catawiki/
+Crunchr/
+FareHarbor/
+October/
+Pleo/
+Queen Square Recruitment/
+UWV/
+
+# Personal notes and transcripts
+ai guys notes.md
+ai guys transcript.txt
+CLAUDE - pertinence product.md
+Stories 2025.docx
+Cover Letter - OpenUp.docx
+prompt create cv.txt
+
+# Copyrighted reference materials
+Sally Torance--VP of Product Resume example.*
+cover letter article.*
+How to customize your resume to actually get PM interviews.pdf
+
+# Local config
+.claude/settings.local.json
+
+# Junk
+nul
+
+# Python
+__pycache__/
+*.pyc
